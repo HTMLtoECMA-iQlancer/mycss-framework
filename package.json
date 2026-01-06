@@ -1,0 +1,19 @@
+{
+  "name": "@yourname/mycss",
+  "version": "1.0.0",
+  "description": "Lightweight utility-first CSS framework like Tailwind",
+  "bin": {
+    "mycss": "./bin/mycss.js"
+  },
+  "keywords": [
+    "css",
+    "utility-css",
+    "tailwind-alternative",
+    "jit-css"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "fast-glob": "^3.3.2"
+  }
+}
